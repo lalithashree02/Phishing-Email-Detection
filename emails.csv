@@ -1,0 +1,241 @@
+subject,body,label
+Urgent: Verify your account,Your account will be suspended today. Confirm your password immediately at http://secure-account-verify.example/login Act now to prevent account interruption.,phishing
+Payment failed - action required,We could not process your payment. Update your billing details now using http://billing-update.example Act now to prevent account interruption.,phishing
+You have won a prize,Congratulations! You won a gift card. Claim your reward now at http://claim-prize.example Act now to prevent account interruption.,phishing
+Unusual sign-in detected,We detected an unusual sign-in. Verify your identity at http://login-alert.example or access may be restricted. Act now to prevent account interruption.,phishing
+Mailbox storage full,Your mailbox is full. Click http://mailbox-quota.example to increase storage and keep receiving messages. Act now to prevent account interruption.,phishing
+Invoice overdue,The invoice is overdue. Open the attached payment page at http://invoice-pay.example and settle it immediately. Act now to prevent account interruption.,phishing
+HR document requires review,Please review the confidential salary document at http://employee-docs.example and sign in with your company password. Act now to prevent account interruption.,phishing
+Delivery address problem,Your parcel is on hold because the address is incomplete. Pay a small redelivery fee at http://parcel-redelivery.example. Act now to prevent account interruption.,phishing
+Security team notification,Your password expires in one hour. Reset it through http://password-reset-now.example to avoid losing access. Act now to prevent account interruption.,phishing
+Refund waiting,A refund is waiting for you. Submit your bank details at http://refund-processing.example to receive the money. Act now to prevent account interruption.,phishing
+Tax account warning,Your tax profile is incomplete. Avoid penalties by confirming your information at http://tax-confirm.example. Act now to prevent account interruption.,phishing
+Shared document invitation,A document was shared with you. Sign in at http://document-share-access.example to view it. Act now to prevent account interruption.,phishing
+Bank account locked,We temporarily locked your account. Restore access by entering your credentials at http://bank-unlock.example. Act now to prevent account interruption.,phishing
+Final reminder: claim benefit,This is your final reminder. Claim your benefit before midnight at http://benefit-claim.example. Act now to prevent account interruption.,phishing
+Voicemail notification,You have a new voicemail. Listen securely at http://voice-message-center.example and enter your email password. Act now to prevent account interruption.,phishing
+Meeting agenda for tomorrow,"Hello team, attached is the agenda for tomorrow's project meeting. Please add any topics before 4 PM. Please contact the sender if you have questions.",safe
+Monthly newsletter,"Here is our monthly newsletter with product updates, team news, and upcoming events. You can read it when convenient. Please contact the sender if you have questions.",safe
+Project status update,The project is on schedule. The development team completed the testing milestone and will share the report on Friday. Please contact the sender if you have questions.,safe
+Your appointment confirmation,This message confirms your appointment for Tuesday at 10 AM. Contact the clinic reception if you need to reschedule. Please contact the sender if you have questions.,safe
+Receipt for your purchase,Thank you for your purchase. Your receipt is available in your account order history. No action is needed. Please contact the sender if you have questions.,safe
+Course materials available,The lecture slides and practice exercises are now available in the student portal. Please review them before class. Please contact the sender if you have questions.,safe
+Team lunch invitation,We are planning a team lunch next Thursday. Please reply with your availability so we can reserve a table. Please contact the sender if you have questions.,safe
+Library book reminder,This is a reminder that the library book is due next week. You may renew it through the usual library website. Please contact the sender if you have questions.,safe
+Weekly product digest,"This week's product digest covers recent improvements, known issues, and planned maintenance activities. Please contact the sender if you have questions.",safe
+Travel itinerary,Your travel itinerary is attached for reference. Please check the dates and contact the travel desk with questions. Please contact the sender if you have questions.,safe
+Feedback request,Thank you for attending the workshop. We would appreciate your feedback through the standard course survey. Please contact the sender if you have questions.,safe
+Password changed confirmation,"This is a confirmation that your account password was changed. If you made this change, no further action is required. Please contact the sender if you have questions.",safe
+Invoice available in portal,Your monthly invoice is available in the customer portal. Sign in using your saved bookmark to view it. Please contact the sender if you have questions.,safe
+Office maintenance notice,The office network will undergo scheduled maintenance on Saturday. Some internal services may be unavailable. Please contact the sender if you have questions.,safe
+Family event photos,I uploaded the photos from the family gathering to our shared album. Hope you enjoy looking through them. Please contact the sender if you have questions.,safe
+Urgent: Verify your account - Important,Your account will be suspended today. Confirm your password immediately at http://secure-account-verify.example/login Do not delay; access may be disabled.,phishing
+Payment failed - action required - Important,We could not process your payment. Update your billing details now using http://billing-update.example Do not delay; access may be disabled.,phishing
+You have won a prize - Important,Congratulations! You won a gift card. Claim your reward now at http://claim-prize.example Do not delay; access may be disabled.,phishing
+Unusual sign-in detected - Important,We detected an unusual sign-in. Verify your identity at http://login-alert.example or access may be restricted. Do not delay; access may be disabled.,phishing
+Mailbox storage full - Important,Your mailbox is full. Click http://mailbox-quota.example to increase storage and keep receiving messages. Do not delay; access may be disabled.,phishing
+Invoice overdue - Important,The invoice is overdue. Open the attached payment page at http://invoice-pay.example and settle it immediately. Do not delay; access may be disabled.,phishing
+HR document requires review - Important,Please review the confidential salary document at http://employee-docs.example and sign in with your company password. Do not delay; access may be disabled.,phishing
+Delivery address problem - Important,Your parcel is on hold because the address is incomplete. Pay a small redelivery fee at http://parcel-redelivery.example. Do not delay; access may be disabled.,phishing
+Security team notification - Important,Your password expires in one hour. Reset it through http://password-reset-now.example to avoid losing access. Do not delay; access may be disabled.,phishing
+Refund waiting - Important,A refund is waiting for you. Submit your bank details at http://refund-processing.example to receive the money. Do not delay; access may be disabled.,phishing
+Tax account warning - Important,Your tax profile is incomplete. Avoid penalties by confirming your information at http://tax-confirm.example. Do not delay; access may be disabled.,phishing
+Shared document invitation - Important,A document was shared with you. Sign in at http://document-share-access.example to view it. Do not delay; access may be disabled.,phishing
+Bank account locked - Important,We temporarily locked your account. Restore access by entering your credentials at http://bank-unlock.example. Do not delay; access may be disabled.,phishing
+Final reminder: claim benefit - Important,This is your final reminder. Claim your benefit before midnight at http://benefit-claim.example. Do not delay; access may be disabled.,phishing
+Voicemail notification - Important,You have a new voicemail. Listen securely at http://voice-message-center.example and enter your email password. Do not delay; access may be disabled.,phishing
+Information: Meeting agenda for tomorrow,"Hello team, attached is the agenda for tomorrow's project meeting. Please add any topics before 4 PM. Thank you for your attention.",safe
+Information: Monthly newsletter,"Here is our monthly newsletter with product updates, team news, and upcoming events. You can read it when convenient. Thank you for your attention.",safe
+Information: Project status update,The project is on schedule. The development team completed the testing milestone and will share the report on Friday. Thank you for your attention.,safe
+Information: Your appointment confirmation,This message confirms your appointment for Tuesday at 10 AM. Contact the clinic reception if you need to reschedule. Thank you for your attention.,safe
+Information: Receipt for your purchase,Thank you for your purchase. Your receipt is available in your account order history. No action is needed. Thank you for your attention.,safe
+Information: Course materials available,The lecture slides and practice exercises are now available in the student portal. Please review them before class. Thank you for your attention.,safe
+Information: Team lunch invitation,We are planning a team lunch next Thursday. Please reply with your availability so we can reserve a table. Thank you for your attention.,safe
+Information: Library book reminder,This is a reminder that the library book is due next week. You may renew it through the usual library website. Thank you for your attention.,safe
+Information: Weekly product digest,"This week's product digest covers recent improvements, known issues, and planned maintenance activities. Thank you for your attention.",safe
+Information: Travel itinerary,Your travel itinerary is attached for reference. Please check the dates and contact the travel desk with questions. Thank you for your attention.,safe
+Information: Feedback request,Thank you for attending the workshop. We would appreciate your feedback through the standard course survey. Thank you for your attention.,safe
+Information: Password changed confirmation,"This is a confirmation that your account password was changed. If you made this change, no further action is required. Thank you for your attention.",safe
+Information: Invoice available in portal,Your monthly invoice is available in the customer portal. Sign in using your saved bookmark to view it. Thank you for your attention.,safe
+Information: Office maintenance notice,The office network will undergo scheduled maintenance on Saturday. Some internal services may be unavailable. Thank you for your attention.,safe
+Information: Family event photos,I uploaded the photos from the family gathering to our shared album. Hope you enjoy looking through them. Thank you for your attention.,safe
+Urgent: Verify your account,Your account will be suspended today. Confirm your password immediately at http://secure-account-verify.example/login Use the link above to continue.,phishing
+Payment failed - action required,We could not process your payment. Update your billing details now using http://billing-update.example Use the link above to continue.,phishing
+You have won a prize,Congratulations! You won a gift card. Claim your reward now at http://claim-prize.example Use the link above to continue.,phishing
+Unusual sign-in detected,We detected an unusual sign-in. Verify your identity at http://login-alert.example or access may be restricted. Use the link above to continue.,phishing
+Mailbox storage full,Your mailbox is full. Click http://mailbox-quota.example to increase storage and keep receiving messages. Use the link above to continue.,phishing
+Invoice overdue,The invoice is overdue. Open the attached payment page at http://invoice-pay.example and settle it immediately. Use the link above to continue.,phishing
+HR document requires review,Please review the confidential salary document at http://employee-docs.example and sign in with your company password. Use the link above to continue.,phishing
+Delivery address problem,Your parcel is on hold because the address is incomplete. Pay a small redelivery fee at http://parcel-redelivery.example. Use the link above to continue.,phishing
+Security team notification,Your password expires in one hour. Reset it through http://password-reset-now.example to avoid losing access. Use the link above to continue.,phishing
+Refund waiting,A refund is waiting for you. Submit your bank details at http://refund-processing.example to receive the money. Use the link above to continue.,phishing
+Tax account warning,Your tax profile is incomplete. Avoid penalties by confirming your information at http://tax-confirm.example. Use the link above to continue.,phishing
+Shared document invitation,A document was shared with you. Sign in at http://document-share-access.example to view it. Use the link above to continue.,phishing
+Bank account locked,We temporarily locked your account. Restore access by entering your credentials at http://bank-unlock.example. Use the link above to continue.,phishing
+Final reminder: claim benefit,This is your final reminder. Claim your benefit before midnight at http://benefit-claim.example. Use the link above to continue.,phishing
+Voicemail notification,You have a new voicemail. Listen securely at http://voice-message-center.example and enter your email password. Use the link above to continue.,phishing
+Meeting agenda for tomorrow,"Hello team, attached is the agenda for tomorrow's project meeting. Please add any topics before 4 PM. This message was sent automatically.",safe
+Monthly newsletter,"Here is our monthly newsletter with product updates, team news, and upcoming events. You can read it when convenient. This message was sent automatically.",safe
+Project status update,The project is on schedule. The development team completed the testing milestone and will share the report on Friday. This message was sent automatically.,safe
+Your appointment confirmation,This message confirms your appointment for Tuesday at 10 AM. Contact the clinic reception if you need to reschedule. This message was sent automatically.,safe
+Receipt for your purchase,Thank you for your purchase. Your receipt is available in your account order history. No action is needed. This message was sent automatically.,safe
+Course materials available,The lecture slides and practice exercises are now available in the student portal. Please review them before class. This message was sent automatically.,safe
+Team lunch invitation,We are planning a team lunch next Thursday. Please reply with your availability so we can reserve a table. This message was sent automatically.,safe
+Library book reminder,This is a reminder that the library book is due next week. You may renew it through the usual library website. This message was sent automatically.,safe
+Weekly product digest,"This week's product digest covers recent improvements, known issues, and planned maintenance activities. This message was sent automatically.",safe
+Travel itinerary,Your travel itinerary is attached for reference. Please check the dates and contact the travel desk with questions. This message was sent automatically.,safe
+Feedback request,Thank you for attending the workshop. We would appreciate your feedback through the standard course survey. This message was sent automatically.,safe
+Password changed confirmation,"This is a confirmation that your account password was changed. If you made this change, no further action is required. This message was sent automatically.",safe
+Invoice available in portal,Your monthly invoice is available in the customer portal. Sign in using your saved bookmark to view it. This message was sent automatically.,safe
+Office maintenance notice,The office network will undergo scheduled maintenance on Saturday. Some internal services may be unavailable. This message was sent automatically.,safe
+Family event photos,I uploaded the photos from the family gathering to our shared album. Hope you enjoy looking through them. This message was sent automatically.,safe
+Urgent: Verify your account - Important,Your account will be suspended today. Confirm your password immediately at http://secure-account-verify.example/login Confirm your details to avoid a service problem.,phishing
+Payment failed - action required - Important,We could not process your payment. Update your billing details now using http://billing-update.example Confirm your details to avoid a service problem.,phishing
+You have won a prize - Important,Congratulations! You won a gift card. Claim your reward now at http://claim-prize.example Confirm your details to avoid a service problem.,phishing
+Unusual sign-in detected - Important,We detected an unusual sign-in. Verify your identity at http://login-alert.example or access may be restricted. Confirm your details to avoid a service problem.,phishing
+Mailbox storage full - Important,Your mailbox is full. Click http://mailbox-quota.example to increase storage and keep receiving messages. Confirm your details to avoid a service problem.,phishing
+Invoice overdue - Important,The invoice is overdue. Open the attached payment page at http://invoice-pay.example and settle it immediately. Confirm your details to avoid a service problem.,phishing
+HR document requires review - Important,Please review the confidential salary document at http://employee-docs.example and sign in with your company password. Confirm your details to avoid a service problem.,phishing
+Delivery address problem - Important,Your parcel is on hold because the address is incomplete. Pay a small redelivery fee at http://parcel-redelivery.example. Confirm your details to avoid a service problem.,phishing
+Security team notification - Important,Your password expires in one hour. Reset it through http://password-reset-now.example to avoid losing access. Confirm your details to avoid a service problem.,phishing
+Refund waiting - Important,A refund is waiting for you. Submit your bank details at http://refund-processing.example to receive the money. Confirm your details to avoid a service problem.,phishing
+Tax account warning - Important,Your tax profile is incomplete. Avoid penalties by confirming your information at http://tax-confirm.example. Confirm your details to avoid a service problem.,phishing
+Shared document invitation - Important,A document was shared with you. Sign in at http://document-share-access.example to view it. Confirm your details to avoid a service problem.,phishing
+Bank account locked - Important,We temporarily locked your account. Restore access by entering your credentials at http://bank-unlock.example. Confirm your details to avoid a service problem.,phishing
+Final reminder: claim benefit - Important,This is your final reminder. Claim your benefit before midnight at http://benefit-claim.example. Confirm your details to avoid a service problem.,phishing
+Voicemail notification - Important,You have a new voicemail. Listen securely at http://voice-message-center.example and enter your email password. Confirm your details to avoid a service problem.,phishing
+Information: Meeting agenda for tomorrow,"Hello team, attached is the agenda for tomorrow's project meeting. Please add any topics before 4 PM. Please review the details carefully.",safe
+Information: Monthly newsletter,"Here is our monthly newsletter with product updates, team news, and upcoming events. You can read it when convenient. Please review the details carefully.",safe
+Information: Project status update,The project is on schedule. The development team completed the testing milestone and will share the report on Friday. Please review the details carefully.,safe
+Information: Your appointment confirmation,This message confirms your appointment for Tuesday at 10 AM. Contact the clinic reception if you need to reschedule. Please review the details carefully.,safe
+Information: Receipt for your purchase,Thank you for your purchase. Your receipt is available in your account order history. No action is needed. Please review the details carefully.,safe
+Information: Course materials available,The lecture slides and practice exercises are now available in the student portal. Please review them before class. Please review the details carefully.,safe
+Information: Team lunch invitation,We are planning a team lunch next Thursday. Please reply with your availability so we can reserve a table. Please review the details carefully.,safe
+Information: Library book reminder,This is a reminder that the library book is due next week. You may renew it through the usual library website. Please review the details carefully.,safe
+Information: Weekly product digest,"This week's product digest covers recent improvements, known issues, and planned maintenance activities. Please review the details carefully.",safe
+Information: Travel itinerary,Your travel itinerary is attached for reference. Please check the dates and contact the travel desk with questions. Please review the details carefully.,safe
+Information: Feedback request,Thank you for attending the workshop. We would appreciate your feedback through the standard course survey. Please review the details carefully.,safe
+Information: Password changed confirmation,"This is a confirmation that your account password was changed. If you made this change, no further action is required. Please review the details carefully.",safe
+Information: Invoice available in portal,Your monthly invoice is available in the customer portal. Sign in using your saved bookmark to view it. Please review the details carefully.,safe
+Information: Office maintenance notice,The office network will undergo scheduled maintenance on Saturday. Some internal services may be unavailable. Please review the details carefully.,safe
+Information: Family event photos,I uploaded the photos from the family gathering to our shared album. Hope you enjoy looking through them. Please review the details carefully.,safe
+Urgent: Verify your account,Your account will be suspended today. Confirm your password immediately at http://secure-account-verify.example/login Your immediate response is required.,phishing
+Payment failed - action required,We could not process your payment. Update your billing details now using http://billing-update.example Your immediate response is required.,phishing
+You have won a prize,Congratulations! You won a gift card. Claim your reward now at http://claim-prize.example Your immediate response is required.,phishing
+Unusual sign-in detected,We detected an unusual sign-in. Verify your identity at http://login-alert.example or access may be restricted. Your immediate response is required.,phishing
+Mailbox storage full,Your mailbox is full. Click http://mailbox-quota.example to increase storage and keep receiving messages. Your immediate response is required.,phishing
+Invoice overdue,The invoice is overdue. Open the attached payment page at http://invoice-pay.example and settle it immediately. Your immediate response is required.,phishing
+HR document requires review,Please review the confidential salary document at http://employee-docs.example and sign in with your company password. Your immediate response is required.,phishing
+Delivery address problem,Your parcel is on hold because the address is incomplete. Pay a small redelivery fee at http://parcel-redelivery.example. Your immediate response is required.,phishing
+Security team notification,Your password expires in one hour. Reset it through http://password-reset-now.example to avoid losing access. Your immediate response is required.,phishing
+Refund waiting,A refund is waiting for you. Submit your bank details at http://refund-processing.example to receive the money. Your immediate response is required.,phishing
+Tax account warning,Your tax profile is incomplete. Avoid penalties by confirming your information at http://tax-confirm.example. Your immediate response is required.,phishing
+Shared document invitation,A document was shared with you. Sign in at http://document-share-access.example to view it. Your immediate response is required.,phishing
+Bank account locked,We temporarily locked your account. Restore access by entering your credentials at http://bank-unlock.example. Your immediate response is required.,phishing
+Final reminder: claim benefit,This is your final reminder. Claim your benefit before midnight at http://benefit-claim.example. Your immediate response is required.,phishing
+Voicemail notification,You have a new voicemail. Listen securely at http://voice-message-center.example and enter your email password. Your immediate response is required.,phishing
+Meeting agenda for tomorrow,"Hello team, attached is the agenda for tomorrow's project meeting. Please add any topics before 4 PM. Please contact the sender if you have questions.",safe
+Monthly newsletter,"Here is our monthly newsletter with product updates, team news, and upcoming events. You can read it when convenient. Please contact the sender if you have questions.",safe
+Project status update,The project is on schedule. The development team completed the testing milestone and will share the report on Friday. Please contact the sender if you have questions.,safe
+Your appointment confirmation,This message confirms your appointment for Tuesday at 10 AM. Contact the clinic reception if you need to reschedule. Please contact the sender if you have questions.,safe
+Receipt for your purchase,Thank you for your purchase. Your receipt is available in your account order history. No action is needed. Please contact the sender if you have questions.,safe
+Course materials available,The lecture slides and practice exercises are now available in the student portal. Please review them before class. Please contact the sender if you have questions.,safe
+Team lunch invitation,We are planning a team lunch next Thursday. Please reply with your availability so we can reserve a table. Please contact the sender if you have questions.,safe
+Library book reminder,This is a reminder that the library book is due next week. You may renew it through the usual library website. Please contact the sender if you have questions.,safe
+Weekly product digest,"This week's product digest covers recent improvements, known issues, and planned maintenance activities. Please contact the sender if you have questions.",safe
+Travel itinerary,Your travel itinerary is attached for reference. Please check the dates and contact the travel desk with questions. Please contact the sender if you have questions.,safe
+Feedback request,Thank you for attending the workshop. We would appreciate your feedback through the standard course survey. Please contact the sender if you have questions.,safe
+Password changed confirmation,"This is a confirmation that your account password was changed. If you made this change, no further action is required. Please contact the sender if you have questions.",safe
+Invoice available in portal,Your monthly invoice is available in the customer portal. Sign in using your saved bookmark to view it. Please contact the sender if you have questions.,safe
+Office maintenance notice,The office network will undergo scheduled maintenance on Saturday. Some internal services may be unavailable. Please contact the sender if you have questions.,safe
+Family event photos,I uploaded the photos from the family gathering to our shared album. Hope you enjoy looking through them. Please contact the sender if you have questions.,safe
+Urgent: Verify your account - Important,Your account will be suspended today. Confirm your password immediately at http://secure-account-verify.example/login Failure to respond may affect your account.,phishing
+Payment failed - action required - Important,We could not process your payment. Update your billing details now using http://billing-update.example Failure to respond may affect your account.,phishing
+You have won a prize - Important,Congratulations! You won a gift card. Claim your reward now at http://claim-prize.example Failure to respond may affect your account.,phishing
+Unusual sign-in detected - Important,We detected an unusual sign-in. Verify your identity at http://login-alert.example or access may be restricted. Failure to respond may affect your account.,phishing
+Mailbox storage full - Important,Your mailbox is full. Click http://mailbox-quota.example to increase storage and keep receiving messages. Failure to respond may affect your account.,phishing
+Invoice overdue - Important,The invoice is overdue. Open the attached payment page at http://invoice-pay.example and settle it immediately. Failure to respond may affect your account.,phishing
+HR document requires review - Important,Please review the confidential salary document at http://employee-docs.example and sign in with your company password. Failure to respond may affect your account.,phishing
+Delivery address problem - Important,Your parcel is on hold because the address is incomplete. Pay a small redelivery fee at http://parcel-redelivery.example. Failure to respond may affect your account.,phishing
+Security team notification - Important,Your password expires in one hour. Reset it through http://password-reset-now.example to avoid losing access. Failure to respond may affect your account.,phishing
+Refund waiting - Important,A refund is waiting for you. Submit your bank details at http://refund-processing.example to receive the money. Failure to respond may affect your account.,phishing
+Tax account warning - Important,Your tax profile is incomplete. Avoid penalties by confirming your information at http://tax-confirm.example. Failure to respond may affect your account.,phishing
+Shared document invitation - Important,A document was shared with you. Sign in at http://document-share-access.example to view it. Failure to respond may affect your account.,phishing
+Bank account locked - Important,We temporarily locked your account. Restore access by entering your credentials at http://bank-unlock.example. Failure to respond may affect your account.,phishing
+Final reminder: claim benefit - Important,This is your final reminder. Claim your benefit before midnight at http://benefit-claim.example. Failure to respond may affect your account.,phishing
+Voicemail notification - Important,You have a new voicemail. Listen securely at http://voice-message-center.example and enter your email password. Failure to respond may affect your account.,phishing
+Information: Meeting agenda for tomorrow,"Hello team, attached is the agenda for tomorrow's project meeting. Please add any topics before 4 PM. Thank you for your attention.",safe
+Information: Monthly newsletter,"Here is our monthly newsletter with product updates, team news, and upcoming events. You can read it when convenient. Thank you for your attention.",safe
+Information: Project status update,The project is on schedule. The development team completed the testing milestone and will share the report on Friday. Thank you for your attention.,safe
+Information: Your appointment confirmation,This message confirms your appointment for Tuesday at 10 AM. Contact the clinic reception if you need to reschedule. Thank you for your attention.,safe
+Information: Receipt for your purchase,Thank you for your purchase. Your receipt is available in your account order history. No action is needed. Thank you for your attention.,safe
+Information: Course materials available,The lecture slides and practice exercises are now available in the student portal. Please review them before class. Thank you for your attention.,safe
+Information: Team lunch invitation,We are planning a team lunch next Thursday. Please reply with your availability so we can reserve a table. Thank you for your attention.,safe
+Information: Library book reminder,This is a reminder that the library book is due next week. You may renew it through the usual library website. Thank you for your attention.,safe
+Information: Weekly product digest,"This week's product digest covers recent improvements, known issues, and planned maintenance activities. Thank you for your attention.",safe
+Information: Travel itinerary,Your travel itinerary is attached for reference. Please check the dates and contact the travel desk with questions. Thank you for your attention.,safe
+Information: Feedback request,Thank you for attending the workshop. We would appreciate your feedback through the standard course survey. Thank you for your attention.,safe
+Information: Password changed confirmation,"This is a confirmation that your account password was changed. If you made this change, no further action is required. Thank you for your attention.",safe
+Information: Invoice available in portal,Your monthly invoice is available in the customer portal. Sign in using your saved bookmark to view it. Thank you for your attention.,safe
+Information: Office maintenance notice,The office network will undergo scheduled maintenance on Saturday. Some internal services may be unavailable. Thank you for your attention.,safe
+Information: Family event photos,I uploaded the photos from the family gathering to our shared album. Hope you enjoy looking through them. Thank you for your attention.,safe
+Urgent: Verify your account,Your account will be suspended today. Confirm your password immediately at http://secure-account-verify.example/login Complete the verification process today.,phishing
+Payment failed - action required,We could not process your payment. Update your billing details now using http://billing-update.example Complete the verification process today.,phishing
+You have won a prize,Congratulations! You won a gift card. Claim your reward now at http://claim-prize.example Complete the verification process today.,phishing
+Unusual sign-in detected,We detected an unusual sign-in. Verify your identity at http://login-alert.example or access may be restricted. Complete the verification process today.,phishing
+Mailbox storage full,Your mailbox is full. Click http://mailbox-quota.example to increase storage and keep receiving messages. Complete the verification process today.,phishing
+Invoice overdue,The invoice is overdue. Open the attached payment page at http://invoice-pay.example and settle it immediately. Complete the verification process today.,phishing
+HR document requires review,Please review the confidential salary document at http://employee-docs.example and sign in with your company password. Complete the verification process today.,phishing
+Delivery address problem,Your parcel is on hold because the address is incomplete. Pay a small redelivery fee at http://parcel-redelivery.example. Complete the verification process today.,phishing
+Security team notification,Your password expires in one hour. Reset it through http://password-reset-now.example to avoid losing access. Complete the verification process today.,phishing
+Refund waiting,A refund is waiting for you. Submit your bank details at http://refund-processing.example to receive the money. Complete the verification process today.,phishing
+Tax account warning,Your tax profile is incomplete. Avoid penalties by confirming your information at http://tax-confirm.example. Complete the verification process today.,phishing
+Shared document invitation,A document was shared with you. Sign in at http://document-share-access.example to view it. Complete the verification process today.,phishing
+Bank account locked,We temporarily locked your account. Restore access by entering your credentials at http://bank-unlock.example. Complete the verification process today.,phishing
+Final reminder: claim benefit,This is your final reminder. Claim your benefit before midnight at http://benefit-claim.example. Complete the verification process today.,phishing
+Voicemail notification,You have a new voicemail. Listen securely at http://voice-message-center.example and enter your email password. Complete the verification process today.,phishing
+Meeting agenda for tomorrow,"Hello team, attached is the agenda for tomorrow's project meeting. Please add any topics before 4 PM. This message was sent automatically.",safe
+Monthly newsletter,"Here is our monthly newsletter with product updates, team news, and upcoming events. You can read it when convenient. This message was sent automatically.",safe
+Project status update,The project is on schedule. The development team completed the testing milestone and will share the report on Friday. This message was sent automatically.,safe
+Your appointment confirmation,This message confirms your appointment for Tuesday at 10 AM. Contact the clinic reception if you need to reschedule. This message was sent automatically.,safe
+Receipt for your purchase,Thank you for your purchase. Your receipt is available in your account order history. No action is needed. This message was sent automatically.,safe
+Course materials available,The lecture slides and practice exercises are now available in the student portal. Please review them before class. This message was sent automatically.,safe
+Team lunch invitation,We are planning a team lunch next Thursday. Please reply with your availability so we can reserve a table. This message was sent automatically.,safe
+Library book reminder,This is a reminder that the library book is due next week. You may renew it through the usual library website. This message was sent automatically.,safe
+Weekly product digest,"This week's product digest covers recent improvements, known issues, and planned maintenance activities. This message was sent automatically.",safe
+Travel itinerary,Your travel itinerary is attached for reference. Please check the dates and contact the travel desk with questions. This message was sent automatically.,safe
+Feedback request,Thank you for attending the workshop. We would appreciate your feedback through the standard course survey. This message was sent automatically.,safe
+Password changed confirmation,"This is a confirmation that your account password was changed. If you made this change, no further action is required. This message was sent automatically.",safe
+Invoice available in portal,Your monthly invoice is available in the customer portal. Sign in using your saved bookmark to view it. This message was sent automatically.,safe
+Office maintenance notice,The office network will undergo scheduled maintenance on Saturday. Some internal services may be unavailable. This message was sent automatically.,safe
+Family event photos,I uploaded the photos from the family gathering to our shared album. Hope you enjoy looking through them. This message was sent automatically.,safe
+Urgent: Verify your account - Important,Your account will be suspended today. Confirm your password immediately at http://secure-account-verify.example/login The request will expire shortly.,phishing
+Payment failed - action required - Important,We could not process your payment. Update your billing details now using http://billing-update.example The request will expire shortly.,phishing
+You have won a prize - Important,Congratulations! You won a gift card. Claim your reward now at http://claim-prize.example The request will expire shortly.,phishing
+Unusual sign-in detected - Important,We detected an unusual sign-in. Verify your identity at http://login-alert.example or access may be restricted. The request will expire shortly.,phishing
+Mailbox storage full - Important,Your mailbox is full. Click http://mailbox-quota.example to increase storage and keep receiving messages. The request will expire shortly.,phishing
+Invoice overdue - Important,The invoice is overdue. Open the attached payment page at http://invoice-pay.example and settle it immediately. The request will expire shortly.,phishing
+HR document requires review - Important,Please review the confidential salary document at http://employee-docs.example and sign in with your company password. The request will expire shortly.,phishing
+Delivery address problem - Important,Your parcel is on hold because the address is incomplete. Pay a small redelivery fee at http://parcel-redelivery.example. The request will expire shortly.,phishing
+Security team notification - Important,Your password expires in one hour. Reset it through http://password-reset-now.example to avoid losing access. The request will expire shortly.,phishing
+Refund waiting - Important,A refund is waiting for you. Submit your bank details at http://refund-processing.example to receive the money. The request will expire shortly.,phishing
+Tax account warning - Important,Your tax profile is incomplete. Avoid penalties by confirming your information at http://tax-confirm.example. The request will expire shortly.,phishing
+Shared document invitation - Important,A document was shared with you. Sign in at http://document-share-access.example to view it. The request will expire shortly.,phishing
+Bank account locked - Important,We temporarily locked your account. Restore access by entering your credentials at http://bank-unlock.example. The request will expire shortly.,phishing
+Final reminder: claim benefit - Important,This is your final reminder. Claim your benefit before midnight at http://benefit-claim.example. The request will expire shortly.,phishing
+Voicemail notification - Important,You have a new voicemail. Listen securely at http://voice-message-center.example and enter your email password. The request will expire shortly.,phishing
+Information: Meeting agenda for tomorrow,"Hello team, attached is the agenda for tomorrow's project meeting. Please add any topics before 4 PM. Please review the details carefully.",safe
+Information: Monthly newsletter,"Here is our monthly newsletter with product updates, team news, and upcoming events. You can read it when convenient. Please review the details carefully.",safe
+Information: Project status update,The project is on schedule. The development team completed the testing milestone and will share the report on Friday. Please review the details carefully.,safe
+Information: Your appointment confirmation,This message confirms your appointment for Tuesday at 10 AM. Contact the clinic reception if you need to reschedule. Please review the details carefully.,safe
+Information: Receipt for your purchase,Thank you for your purchase. Your receipt is available in your account order history. No action is needed. Please review the details carefully.,safe
+Information: Course materials available,The lecture slides and practice exercises are now available in the student portal. Please review them before class. Please review the details carefully.,safe
+Information: Team lunch invitation,We are planning a team lunch next Thursday. Please reply with your availability so we can reserve a table. Please review the details carefully.,safe
+Information: Library book reminder,This is a reminder that the library book is due next week. You may renew it through the usual library website. Please review the details carefully.,safe
+Information: Weekly product digest,"This week's product digest covers recent improvements, known issues, and planned maintenance activities. Please review the details carefully.",safe
+Information: Travel itinerary,Your travel itinerary is attached for reference. Please check the dates and contact the travel desk with questions. Please review the details carefully.,safe
+Information: Feedback request,Thank you for attending the workshop. We would appreciate your feedback through the standard course survey. Please review the details carefully.,safe
+Information: Password changed confirmation,"This is a confirmation that your account password was changed. If you made this change, no further action is required. Please review the details carefully.",safe
+Information: Invoice available in portal,Your monthly invoice is available in the customer portal. Sign in using your saved bookmark to view it. Please review the details carefully.,safe
+Information: Office maintenance notice,The office network will undergo scheduled maintenance on Saturday. Some internal services may be unavailable. Please review the details carefully.,safe
+Information: Family event photos,I uploaded the photos from the family gathering to our shared album. Hope you enjoy looking through them. Please review the details carefully.,safe
