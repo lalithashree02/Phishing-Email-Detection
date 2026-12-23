@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.vscode/
+models/*.pkl
+reports/metrics.json
+reports/confusion_matrix.png
